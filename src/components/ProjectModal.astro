@@ -244,7 +244,8 @@ const tr = useT(locale);
               target="_blank"
               rel="noopener noreferrer"
               class="flex-1 py-2.5 border border-lab-border text-gray-300 font-bold text-center rounded-lg text-sm hover:border-neon-cyan hover:text-neon-cyan transition-all"
-              >{tr("projects.liveDemo")}</a
+              x-text={`selectedProject?.demoKind === 'download' ? '${tr("projects.download")}' : '${tr("projects.liveDemo")}'`}
+              ></a
             >
             <span
               x-show="selectedProject && !selectedProject.repoUrl && !selectedProject.demoUrl"

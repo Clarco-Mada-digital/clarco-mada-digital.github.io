@@ -422,6 +422,7 @@ const addBtn =
               <div class="grid sm:grid-cols-2 gap-4">
                 <div><label class={label}>Lien code (repo)</label><input class={input} x-model="project.repoUrl" placeholder="https://github.com/..." autocomplete="off" /></div>
                 <div><label class={label}>Lien démo</label><input class={input} x-model="project.demoUrl" placeholder="https://..." autocomplete="off" /></div>
+                <div><label class={label}>Type du lien démo</label><select class={input} x-model="project.demoKind"><option value="">Démo live</option><option value="download">Télécharger (appli de bureau)</option></select></div>
               </div>
 
               <!-- Images -->

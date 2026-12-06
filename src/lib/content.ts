@@ -25,6 +25,8 @@ export interface Project {
   gradient: string;
   repoUrl?: string;
   demoUrl?: string;
+  /** « download » pour une appli de bureau : le bouton affiche « Télécharger » au lieu de « Démo live ». */
+  demoKind?: "demo" | "download";
   /** Image de couverture (URL externe ou chemin local type /projects/foo.jpg). */
   cover?: string;
   /** Images de démo affichées dans la modale. */

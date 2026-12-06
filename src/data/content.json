@@ -1,8 +1,8 @@
 {
   "site": {
     "name": "Clarco RAHERINANDRASANA",
-    "handle": "bryan_clark",
-    "initials": "BC",
+    "handle": "clarco_r",
+    "initials": "CR",
     "role": "Full-Stack & Mobile Architect",
     "titleTag": "Clarco RAHERINANDRASANA // Full-Stack & Mobile Architect",
     "description": "Clarco RAHERINANDRASANA — développeur Full-Stack & Mobile (React, Node.js, Flutter) basé à Antsiranana, Madagascar. Portfolio, labos interactifs (WebGL, Canvas) et articles sur le développement web, mobile et l'IA.",
@@ -161,8 +161,8 @@
       "name": "Basy-Eky",
       "year": "2026",
       "featured": true,
-      "shortDesc": "**BASY** est une solution mobile complète dédiée à la lutte contre les violences basées sur le genre (VBG) et la protection des mineurs. Le projet comprend deux applications distinctes qui travaillent ensemble pour offrir un écosystème sécurisé de signalement et de gestion des cas.",
-      "fullDesc": "**BASY** est une solution mobile complète dédiée à la lutte contre les violences basées sur le genre (VBG) et la protection des mineurs. Le projet comprend deux applications distinctes qui travaillent ensemble pour offrir un écosystème sécurisé de signalement et de gestion des cas.",
+      "shortDesc": "BASY est une solution mobile complète dédiée à la lutte contre les violences basées sur le genre (VBG) et la protection des mineurs. Le projet comprend deux applications distinctes qui travaillent ensemble pour offrir un écosystème sécurisé de signalement et de gestion des cas.",
+      "fullDesc": "BASY est une solution mobile complète dédiée à la lutte contre les violences basées sur le genre (VBG) et la protection des mineurs. Le projet comprend deux applications distinctes qui travaillent ensemble pour offrir un écosystème sécurisé de signalement et de gestion des cas.",
       "tags": [
         "React Native",
         "TypeScript"
@@ -322,7 +322,7 @@
       ],
       "gradient": "bg-gradient-to-br from-neon-green/30 to-neon-cyan/30",
       "repoUrl": "https://github.com/Clarco-Mada-digital/omniagent",
-      "demoUrl": "",
+      "demoUrl": "https://github.com/Clarco-Mada-digital/omniagent/releases/latest",
       "cover": "/projects/omniagent-02-mqyz4etu.webp",
       "gallery": [
         "/projects/omniagent-04-mqyz4lsm.webp",
@@ -338,7 +338,8 @@
         "Application de bureau (Tauri)"
       ],
       "category": "perso",
-      "includeInCv": false
+      "includeInCv": false,
+      "demoKind": "download"
     },
     {
       "id": 4,
@@ -621,7 +622,11 @@
       "repoUrl": "https://github.com/Clarco-Mada-digital/orbit",
       "demoUrl": "https://github.com/Clarco-Mada-digital/orbit/releases/latest",
       "cover": "/projects/orbit-cover.webp",
-      "gallery": [],
+      "gallery": [
+        "/projects/orbit-cover.webp",
+        "/projects/orbit-studio.webp",
+        "/projects/orbit-annotation.webp"
+      ],
       "features": [
         "Profils multiples et sessions cookies isolées",
         "Conteneurs multi-comptes pour un même service",
@@ -632,7 +637,8 @@
         "Build multiplateforme signé et mise à jour auto"
       ],
       "category": "perso",
-      "includeInCv": true
+      "includeInCv": true,
+      "demoKind": "download"
     },
     {
       "id": 16,
@@ -651,8 +657,8 @@
       ],
       "gradient": "bg-gradient-to-br from-neon-green/30 to-neon-cyan/30",
       "repoUrl": "https://github.com/Clarco-Mada-digital/aura",
-      "demoUrl": "",
-      "cover": "",
+      "demoUrl": "https://github.com/Clarco-Mada-digital/aura/releases/latest",
+      "cover": "/projects/aura-cover.webp",
       "gallery": [],
       "features": [
         "Une app = un processus scrcpy = un écran virtuel",
@@ -687,7 +693,8 @@
           }
         ],
         "outcome": "Un widget qui apparaît au raccourci, tient en une barre de recherche et une ligne de favoris, et gère notifications, radios, transfert de fichiers et multi-appareils. Les contraintes de la plateforme ont dicté l'architecture plutôt que d'être contournées."
-      }
+      },
+      "demoKind": "download"
     },
     {
       "id": 17,
@@ -851,7 +858,7 @@
       ],
       "gradient": "bg-gradient-to-br from-neon-cyan/30 to-neon-green/30",
       "repoUrl": "https://github.com/Clarco-Mada-digital/novaterm",
-      "demoUrl": "",
+      "demoUrl": "https://github.com/Clarco-Mada-digital/novaterm/releases/latest",
       "cover": "/projects/novaterm-cover.webp",
       "gallery": [],
       "features": [
@@ -864,7 +871,8 @@
         "Configuration TOML rechargée à chaud (Ctrl+,)"
       ],
       "category": "perso",
-      "includeInCv": true
+      "includeInCv": true,
+      "demoKind": "download"
     }
   ],
   "experience": [
