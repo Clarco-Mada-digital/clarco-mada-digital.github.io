@@ -514,7 +514,7 @@ function portfolioApp() {
           const fd = new FormData();
           fd.append("access_key", web3key);
           fd.append("subject", `Nouveau message de ${this.form.name} — Portfolio`);
-          fd.append("from_name", "Portfolio Bryan Clark");
+          fd.append("from_name", "Portfolio Clarco RAHERINANDRASANA");
           fd.append("name", this.form.name);
           fd.append("email", this.form.email);
           fd.append("message", this.form.message);

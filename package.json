@@ -2,7 +2,7 @@
   "name": "bryan-clark-portfolio",
   "type": "module",
   "version": "1.0.0",
-  "description": "Portfolio de Bryan Clark — Full-Stack & Mobile Architect. Construit avec Astro, Tailwind & Alpine.js.",
+  "description": "Portfolio de Clarco RAHERINANDRASANA — Full-Stack & Mobile Architect. Construit avec Astro, Tailwind & Alpine.js.",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
